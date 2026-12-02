@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T22:38:38.108Z",
+  "generatedAt": "2026-12-02T21:37:34.644Z",
   "site": "https://cf-anheplayer-a04.pages.dev",
   "totalChecked": 46,
-  "totalPassing": 32,
-  "included": 25,
+  "totalPassing": 29,
+  "included": 22,
   "removedDuplicates": [
     {
       "id": "54480a6344",
@@ -55,16 +55,38 @@
       "reason": "同名重复，只保留通过数 / 通过率更高的一项。"
     },
     {
-      "id": "071fea77d7",
+      "id": "89b501e4bd",
       "name": "星澜聚合音源 (StellarWave)",
       "version": "v4.0.2",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/071fea77d7.js",
-      "keptId": "89b501e4bd",
+      "url": "https://cf-anheplayer-a04.pages.dev/sources/89b501e4bd.js",
+      "keptId": "071fea77d7",
       "reason": "同名重复，只保留通过数 / 通过率更高的一项。"
     }
   ],
   "usage": "本文件不是一个可直接导入洛雪 / AnhePlayer 的 .js 音源脚本。把多个脚本拼成一个 .js 会因重复声明与重复注册而报错或互相覆盖。正确用法：支持订阅清单的客户端填入本 JSON 的地址；标准客户端按 sources 里 url 的顺序逐个在线导入，并开启播放失败自动换源，播放器会在多个已导入音源之间兜底，这才是运行时的“合并”。",
   "sources": [
+    {
+      "id": "071fea77d7",
+      "name": "星澜聚合音源 (StellarWave)",
+      "title": "56d2f39627",
+      "version": "v4.0.2",
+      "author": "星澜团队",
+      "category": "标准",
+      "status": "available",
+      "passed": "6/6",
+      "platformsPassed": [
+        "tx",
+        "wy",
+        "kw",
+        "kg",
+        "mg",
+        "qs"
+      ],
+      "platformsFailed": [],
+      "path": "/sources/071fea77d7.js",
+      "url": "https://cf-anheplayer-a04.pages.dev/sources/071fea77d7.js",
+      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E6%A0%87%E5%87%86/56d2f39627.js"
+    },
     {
       "id": "048bce00df",
       "name": "杰翔聚合音源",
@@ -129,29 +151,6 @@
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E6%A0%87%E5%87%86/lx-source.js"
     },
     {
-      "id": "e292de0721",
-      "name": "墨澜聚合音源",
-      "title": "3c9c4b293e",
-      "version": "2.3.6",
-      "author": "白姬9527(2449067834)",
-      "category": "标准",
-      "status": "partial",
-      "passed": "5/6",
-      "platformsPassed": [
-        "tx",
-        "wy",
-        "kg",
-        "mg",
-        "qs"
-      ],
-      "platformsFailed": [
-        "kw"
-      ],
-      "path": "/sources/e292de0721.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/e292de0721.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E6%A0%87%E5%87%86/3c9c4b293e.js"
-    },
-    {
       "id": "22336a5ad6",
       "name": "HYWmusic_公益版",
       "title": "HYWmusic_公益版V1.2.0",
@@ -173,29 +172,6 @@
       "path": "/sources/22336a5ad6.js",
       "url": "https://cf-anheplayer-a04.pages.dev/sources/22336a5ad6.js",
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/HYWmusic_%E5%85%AC%E7%9B%8A%E7%89%88V1.2.0.js"
-    },
-    {
-      "id": "89b501e4bd",
-      "name": "星澜聚合音源 (StellarWave)",
-      "title": "stellarwave-v4.0.2",
-      "version": "v4.0.2",
-      "author": "星澜团队",
-      "category": "一般",
-      "status": "partial",
-      "passed": "5/6",
-      "platformsPassed": [
-        "tx",
-        "wy",
-        "kw",
-        "kg",
-        "mg"
-      ],
-      "platformsFailed": [
-        "qs"
-      ],
-      "path": "/sources/89b501e4bd.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/89b501e4bd.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/stellarwave-v4.0.2.js"
     },
     {
       "id": "2e8e5efc47",
@@ -220,50 +196,6 @@
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%BC%98%E8%B4%A8/%E5%9B%9E%E9%81%BF%E8%81%9A%E5%90%88V0.0.1.js"
     },
     {
-      "id": "db1633ebdc",
-      "name": "👖裤佬SVIP音源(二改整合版)",
-      "title": "裤佬SVIP音源(二改整合版) v3.0.0",
-      "version": "v3.0.0 | 2026-08-19",
-      "author": "裤佬 | 安妮 | 星海",
-      "category": "优质",
-      "status": "partial",
-      "passed": "4/5",
-      "platformsPassed": [
-        "wy",
-        "kw",
-        "kg",
-        "mg"
-      ],
-      "platformsFailed": [
-        "tx"
-      ],
-      "path": "/sources/db1633ebdc.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/db1633ebdc.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%BC%98%E8%B4%A8/%E8%A3%A4%E4%BD%ACSVIP%E9%9F%B3%E6%BA%90(%E4%BA%8C%E6%94%B9%E6%95%B4%E5%90%88%E7%89%88)%20v3.0.0.js"
-    },
-    {
-      "id": "b1a8262629",
-      "name": "Hei Music聚合源",
-      "title": "d0947a4fe4",
-      "version": "v2.2.2-261031-fix",
-      "author": "Compile by CatXiaolan",
-      "category": "标准",
-      "status": "partial",
-      "passed": "4/5",
-      "platformsPassed": [
-        "kw",
-        "tx",
-        "wy",
-        "mg"
-      ],
-      "platformsFailed": [
-        "kg"
-      ],
-      "path": "/sources/b1a8262629.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/b1a8262629.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E6%A0%87%E5%87%86/d0947a4fe4.js"
-    },
-    {
       "id": "648d5f515a",
       "name": "fish_music",
       "title": "fish-music1.9.0",
@@ -286,6 +218,29 @@
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/fish-music1.9.0.js"
     },
     {
+      "id": "e292de0721",
+      "name": "墨澜聚合音源",
+      "title": "3c9c4b293e",
+      "version": "2.3.6",
+      "author": "白姬9527(2449067834)",
+      "category": "标准",
+      "status": "partial",
+      "passed": "4/6",
+      "platformsPassed": [
+        "tx",
+        "kg",
+        "mg",
+        "qs"
+      ],
+      "platformsFailed": [
+        "wy",
+        "kw"
+      ],
+      "path": "/sources/e292de0721.js",
+      "url": "https://cf-anheplayer-a04.pages.dev/sources/e292de0721.js",
+      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E6%A0%87%E5%87%86/3c9c4b293e.js"
+    },
+    {
       "id": "315819a926",
       "name": "星海音乐源",
       "title": "xinghai-music-sourcev2.3.20",
@@ -296,60 +251,39 @@
       "passed": "4/6",
       "platformsPassed": [
         "wy",
-        "kg",
         "kw",
-        "mg"
+        "mg",
+        "qs"
       ],
       "platformsFailed": [
         "tx",
-        "qs"
+        "kg"
       ],
       "path": "/sources/315819a926.js",
       "url": "https://cf-anheplayer-a04.pages.dev/sources/315819a926.js",
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%BC%98%E8%B4%A8/xinghai-music-sourcev2.3.20.js"
     },
     {
-      "id": "5b1c5dcdb2",
-      "name": "屿溪-终章（修复版）",
-      "title": "屿溪终章修复V1",
-      "version": "0.1.0",
-      "author": "屿溪（接口修复：Kodi）",
-      "category": "一般",
-      "status": "partial",
-      "passed": "3/4",
-      "platformsPassed": [
-        "wy",
-        "kg",
-        "kw"
-      ],
-      "platformsFailed": [
-        "tx"
-      ],
-      "path": "/sources/5b1c5dcdb2.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/5b1c5dcdb2.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E5%B1%BF%E6%BA%AA%E7%BB%88%E7%AB%A0%E4%BF%AE%E5%A4%8DV1.js"
-    },
-    {
-      "id": "2f0663b30a",
-      "name": "西瓜聚合源",
-      "title": "西瓜聚合",
-      "version": "v1.40",
-      "author": "整合自多个音源",
-      "category": "一般",
+      "id": "db1633ebdc",
+      "name": "👖裤佬SVIP音源(二改整合版)",
+      "title": "裤佬SVIP音源(二改整合版) v3.0.0",
+      "version": "v3.0.0 | 2026-08-19",
+      "author": "裤佬 | 安妮 | 星海",
+      "category": "优质",
       "status": "partial",
       "passed": "3/5",
       "platformsPassed": [
         "wy",
-        "tx",
-        "kw"
-      ],
-      "platformsFailed": [
-        "kg",
+        "kw",
         "mg"
       ],
-      "path": "/sources/2f0663b30a.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/2f0663b30a.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E8%A5%BF%E7%93%9C%E8%81%9A%E5%90%88.js"
+      "platformsFailed": [
+        "tx",
+        "kg"
+      ],
+      "path": "/sources/db1633ebdc.js",
+      "url": "https://cf-anheplayer-a04.pages.dev/sources/db1633ebdc.js",
+      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%BC%98%E8%B4%A8/%E8%A3%A4%E4%BD%ACSVIP%E9%9F%B3%E6%BA%90(%E4%BA%8C%E6%94%B9%E6%95%B4%E5%90%88%E7%89%88)%20v3.0.0.js"
     },
     {
       "id": "650f22588d",
@@ -395,47 +329,47 @@
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E8%BD%BB%E9%87%8F%E9%9F%B3%E6%BA%90_%E5%A4%9A%E6%BA%90%E5%B9%B6%E8%A1%8C%EF%BC%88%E9%85%B7%E6%88%91%E5%93%87%E7%BD%91%E6%98%93%E4%BA%91%E6%97%A0%E6%8D%9F%2B%E5%85%B6%E4%BB%96mp3%EF%BC%89.js"
     },
     {
-      "id": "2305d53240",
-      "name": "aya `https://t.me/aya_app_tool`",
-      "title": "aya音源v1.0.2（QQ无法下载）",
-      "version": "v1.0.2",
-      "author": "aya `https://t.me/aya_app_tool`",
+      "id": "5b1c5dcdb2",
+      "name": "屿溪-终章（修复版）",
+      "title": "屿溪终章修复V1",
+      "version": "0.1.0",
+      "author": "屿溪（接口修复：Kodi）",
       "category": "一般",
       "status": "partial",
       "passed": "2/4",
       "platformsPassed": [
         "wy",
-        "kg"
+        "kw"
       ],
       "platformsFailed": [
-        "kw",
-        "mg"
+        "tx",
+        "kg"
       ],
-      "path": "/sources/2305d53240.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/2305d53240.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/aya%E9%9F%B3%E6%BA%90v1.0.2%EF%BC%88QQ%E6%97%A0%E6%B3%95%E4%B8%8B%E8%BD%BD%EF%BC%89.js"
+      "path": "/sources/5b1c5dcdb2.js",
+      "url": "https://cf-anheplayer-a04.pages.dev/sources/5b1c5dcdb2.js",
+      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E5%B1%BF%E6%BA%AA%E7%BB%88%E7%AB%A0%E4%BF%AE%E5%A4%8DV1.js"
     },
     {
-      "id": "e4baddc775",
-      "name": "lx-玉宁熙-Pro",
-      "title": "lx-玉宁熙1.2.5",
-      "version": "v1.2.5",
-      "author": "ynx(2363768762)",
+      "id": "2f0663b30a",
+      "name": "西瓜聚合源",
+      "title": "西瓜聚合",
+      "version": "v1.40",
+      "author": "整合自多个音源",
       "category": "一般",
       "status": "partial",
       "passed": "2/5",
       "platformsPassed": [
-        "wy",
-        "kg"
+        "tx",
+        "kw"
       ],
       "platformsFailed": [
-        "tx",
-        "kw",
+        "wy",
+        "kg",
         "mg"
       ],
-      "path": "/sources/e4baddc775.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/e4baddc775.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/lx-%E7%8E%89%E5%AE%81%E7%86%991.2.5.js"
+      "path": "/sources/2f0663b30a.js",
+      "url": "https://cf-anheplayer-a04.pages.dev/sources/2f0663b30a.js",
+      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E8%A5%BF%E7%93%9C%E8%81%9A%E5%90%88.js"
     },
     {
       "id": "remote-qdy",
@@ -541,27 +475,6 @@
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E7%A8%B3%E5%AE%9A%E7%89%88%E9%9F%B3%E6%BA%90%20v1.0.3.js"
     },
     {
-      "id": "ad23fdca50",
-      "name": "安妮独家音源",
-      "title": "安妮独家音源 v5",
-      "version": "v5",
-      "author": "",
-      "category": "优质",
-      "status": "partial",
-      "passed": "1/4",
-      "platformsPassed": [
-        "wy"
-      ],
-      "platformsFailed": [
-        "kg",
-        "tx",
-        "kw"
-      ],
-      "path": "/sources/ad23fdca50.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/ad23fdca50.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%BC%98%E8%B4%A8/%E5%AE%89%E5%A6%AE%E7%8B%AC%E5%AE%B6%E9%9F%B3%E6%BA%90%20v5.js"
-    },
-    {
       "id": "a4ad0fc396",
       "name": "溯音音源",
       "title": "溯音音源_v1",
@@ -581,6 +494,28 @@
       "path": "/sources/a4ad0fc396.js",
       "url": "https://cf-anheplayer-a04.pages.dev/sources/a4ad0fc396.js",
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E6%BA%AF%E9%9F%B3%E9%9F%B3%E6%BA%90_v1.js"
+    },
+    {
+      "id": "b1a8262629",
+      "name": "Hei Music聚合源",
+      "title": "d0947a4fe4",
+      "version": "v2.2.2-261031-fix",
+      "author": "Compile by CatXiaolan",
+      "category": "标准",
+      "status": "partial",
+      "passed": "1/5",
+      "platformsPassed": [
+        "mg"
+      ],
+      "platformsFailed": [
+        "kw",
+        "kg",
+        "tx",
+        "wy"
+      ],
+      "path": "/sources/b1a8262629.js",
+      "url": "https://cf-anheplayer-a04.pages.dev/sources/b1a8262629.js",
+      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E6%A0%87%E5%87%86/d0947a4fe4.js"
     },
     {
       "id": "2ddb3474ec",
