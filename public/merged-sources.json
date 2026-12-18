@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T20:33:53.064Z",
+  "generatedAt": "2026-12-18T05:22:02.143Z",
   "site": "https://cf-anheplayer-a04.pages.dev",
   "totalChecked": 46,
-  "totalPassing": 20,
-  "included": 18,
+  "totalPassing": 19,
+  "included": 16,
   "removedDuplicates": [
     {
       "id": "e292de0721",
@@ -21,31 +21,18 @@
       "url": "https://cf-anheplayer-a04.pages.dev/sources/b63bd95c38.js",
       "keptId": "remote-qdy",
       "reason": "同名同作者，保留在线 9.3 93特供版：与本地 v4.1 本轮平台结果相同（2/5），后端域名为 v4.1 的超集。"
+    },
+    {
+      "id": "071fea77d7",
+      "name": "星澜聚合音源 (StellarWave)",
+      "version": "v4.0.2",
+      "url": "https://cf-anheplayer-a04.pages.dev/sources/071fea77d7.js",
+      "keptId": "89b501e4bd",
+      "reason": "同名重复，只保留通过数 / 通过率更高的一项。"
     }
   ],
   "usage": "本文件不是一个可直接导入洛雪 / AnhePlayer 的 .js 音源脚本。把多个脚本拼成一个 .js 会因重复声明与重复注册而报错或互相覆盖。正确用法：支持订阅清单的客户端填入本 JSON 的地址；标准客户端按 sources 里 url 的顺序逐个在线导入，并开启播放失败自动换源，播放器会在多个已导入音源之间兜底，这才是运行时的“合并”。",
   "sources": [
-    {
-      "id": "f600412fe0",
-      "name": "豆包定制[聚合音源]",
-      "title": "lx-source",
-      "version": "11.11 接口满编版",
-      "author": "豆包定制",
-      "category": "标准",
-      "status": "available",
-      "passed": "5/5",
-      "platformsPassed": [
-        "wy",
-        "tx",
-        "kw",
-        "kg",
-        "mg"
-      ],
-      "platformsFailed": [],
-      "path": "/sources/f600412fe0.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/f600412fe0.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E6%A0%87%E5%87%86/lx-source.js"
-    },
     {
       "id": "remote-xinghai",
       "name": "星海音乐源",
@@ -90,6 +77,28 @@
       "path": "/sources/648d5f515a.js",
       "url": "https://cf-anheplayer-a04.pages.dev/sources/648d5f515a.js",
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/fish-music1.9.0.js"
+    },
+    {
+      "id": "f600412fe0",
+      "name": "豆包定制[聚合音源]",
+      "title": "lx-source",
+      "version": "11.11 接口满编版",
+      "author": "豆包定制",
+      "category": "标准",
+      "status": "partial",
+      "passed": "3/5",
+      "platformsPassed": [
+        "tx",
+        "kw",
+        "kg"
+      ],
+      "platformsFailed": [
+        "wy",
+        "mg"
+      ],
+      "path": "/sources/f600412fe0.js",
+      "url": "https://cf-anheplayer-a04.pages.dev/sources/f600412fe0.js",
+      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E6%A0%87%E5%87%86/lx-source.js"
     },
     {
       "id": "048bce00df",
@@ -259,27 +268,6 @@
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E6%BA%AF%E9%9F%B3%E9%9F%B3%E6%BA%90_v1.js"
     },
     {
-      "id": "5b1c5dcdb2",
-      "name": "屿溪-终章（修复版）",
-      "title": "屿溪终章修复V1",
-      "version": "0.1.0",
-      "author": "屿溪（接口修复：Kodi）",
-      "category": "一般",
-      "status": "partial",
-      "passed": "1/4",
-      "platformsPassed": [
-        "kw"
-      ],
-      "platformsFailed": [
-        "wy",
-        "tx",
-        "kg"
-      ],
-      "path": "/sources/5b1c5dcdb2.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/5b1c5dcdb2.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E5%B1%BF%E6%BA%AA%E7%BB%88%E7%AB%A0%E4%BF%AE%E5%A4%8DV1.js"
-    },
-    {
       "id": "2e8e5efc47",
       "name": "回避聚合 (HuiBi Aggregate)",
       "title": "回避聚合V0.0.1",
@@ -300,28 +288,6 @@
       "path": "/sources/2e8e5efc47.js",
       "url": "https://cf-anheplayer-a04.pages.dev/sources/2e8e5efc47.js",
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%BC%98%E8%B4%A8/%E5%9B%9E%E9%81%BF%E8%81%9A%E5%90%88V0.0.1.js"
-    },
-    {
-      "id": "b1a8262629",
-      "name": "Hei Music聚合源",
-      "title": "d0947a4fe4",
-      "version": "v2.2.2-261031-fix",
-      "author": "Compile by CatXiaolan",
-      "category": "标准",
-      "status": "partial",
-      "passed": "1/5",
-      "platformsPassed": [
-        "tx"
-      ],
-      "platformsFailed": [
-        "kw",
-        "kg",
-        "wy",
-        "mg"
-      ],
-      "path": "/sources/b1a8262629.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/b1a8262629.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E6%A0%87%E5%87%86/d0947a4fe4.js"
     },
     {
       "id": "d8bae94520",
