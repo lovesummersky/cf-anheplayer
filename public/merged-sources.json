@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T11:28:29.057Z",
+  "generatedAt": "2026-12-23T18:59:05.946Z",
   "site": "https://cf-anheplayer-a04.pages.dev",
   "totalChecked": 46,
-  "totalPassing": 21,
-  "included": 19,
+  "totalPassing": 19,
+  "included": 17,
   "removedDuplicates": [
     {
       "id": "e292de0721",
@@ -26,6 +26,29 @@
   "usage": "本文件不是一个可直接导入洛雪 / AnhePlayer 的 .js 音源脚本。把多个脚本拼成一个 .js 会因重复声明与重复注册而报错或互相覆盖。正确用法：支持订阅清单的客户端填入本 JSON 的地址；标准客户端按 sources 里 url 的顺序逐个在线导入，并开启播放失败自动换源，播放器会在多个已导入音源之间兜底，这才是运行时的“合并”。",
   "sources": [
     {
+      "id": "remote-xinghai",
+      "name": "星海音乐源",
+      "title": "XingHai（星海）",
+      "version": "v3.2.23",
+      "author": "万去了了 / 科学大魔王",
+      "category": "在线",
+      "status": "partial",
+      "passed": "4/6",
+      "platformsPassed": [
+        "wy",
+        "kg",
+        "kw",
+        "mg"
+      ],
+      "platformsFailed": [
+        "tx",
+        "qs"
+      ],
+      "path": "/sources/remote/xinghai.js",
+      "url": "https://cf-anheplayer-a04.pages.dev/sources/remote/xinghai.js",
+      "fallbackUrl": "https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/xinghai/latest.js"
+    },
+    {
       "id": "048bce00df",
       "name": "杰翔聚合音源",
       "title": "杰翔聚合音源V2.3.0（QQ用不了）",
@@ -46,6 +69,28 @@
       "path": "/sources/048bce00df.js",
       "url": "https://cf-anheplayer-a04.pages.dev/sources/048bce00df.js",
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E6%9D%B0%E7%BF%94%E8%81%9A%E5%90%88%E9%9F%B3%E6%BA%90V2.3.0%EF%BC%88QQ%E7%94%A8%E4%B8%8D%E4%BA%86%EF%BC%89.js"
+    },
+    {
+      "id": "648d5f515a",
+      "name": "fish_music",
+      "title": "fish-music1.9.0",
+      "version": "1.9.0",
+      "author": "大鱼吃小鱼",
+      "category": "一般",
+      "status": "partial",
+      "passed": "3/5",
+      "platformsPassed": [
+        "kg",
+        "tx",
+        "mg"
+      ],
+      "platformsFailed": [
+        "kw",
+        "wy"
+      ],
+      "path": "/sources/648d5f515a.js",
+      "url": "https://cf-anheplayer-a04.pages.dev/sources/648d5f515a.js",
+      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/fish-music1.9.0.js"
     },
     {
       "id": "650f22588d",
@@ -92,29 +137,6 @@
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/stellarwave-v0.0.14.js"
     },
     {
-      "id": "remote-xinghai",
-      "name": "星海音乐源",
-      "title": "XingHai（星海）",
-      "version": "v3.2.23",
-      "author": "万去了了 / 科学大魔王",
-      "category": "在线",
-      "status": "partial",
-      "passed": "3/6",
-      "platformsPassed": [
-        "wy",
-        "kg",
-        "mg"
-      ],
-      "platformsFailed": [
-        "tx",
-        "kw",
-        "qs"
-      ],
-      "path": "/sources/remote/xinghai.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/remote/xinghai.js",
-      "fallbackUrl": "https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/xinghai/latest.js"
-    },
-    {
       "id": "6f5ceaed60",
       "name": "轻量音源（四平台多源并行）",
       "title": "轻量音源_多源并行（酷我哇网易云无损+其他mp3）",
@@ -158,28 +180,6 @@
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%BC%98%E8%B4%A8/%E5%9B%9E%E9%81%BF%E8%81%9A%E5%90%88V0.0.1.js"
     },
     {
-      "id": "b63bd95c38",
-      "name": "全豆要[聚合音源]",
-      "title": "全豆要-聚合音源-V4.1（酷狗挂了）",
-      "version": "v4.1",
-      "author": "全豆要 and Gemini优化 Toskysun去混淆 TZB679兼容性处理，修复部分平台播放无法获取链接语音问题",
-      "category": "一般",
-      "status": "partial",
-      "passed": "2/5",
-      "platformsPassed": [
-        "wy",
-        "kw"
-      ],
-      "platformsFailed": [
-        "tx",
-        "kg",
-        "mg"
-      ],
-      "path": "/sources/b63bd95c38.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/b63bd95c38.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E5%85%A8%E8%B1%86%E8%A6%81-%E8%81%9A%E5%90%88%E9%9F%B3%E6%BA%90-V4.1%EF%BC%88%E9%85%B7%E7%8B%97%E6%8C%82%E4%BA%86%EF%BC%89.js"
-    },
-    {
       "id": "2f0663b30a",
       "name": "西瓜聚合源",
       "title": "西瓜聚合",
@@ -202,28 +202,6 @@
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E8%A5%BF%E7%93%9C%E8%81%9A%E5%90%88.js"
     },
     {
-      "id": "648d5f515a",
-      "name": "fish_music",
-      "title": "fish-music1.9.0",
-      "version": "1.9.0",
-      "author": "大鱼吃小鱼",
-      "category": "一般",
-      "status": "partial",
-      "passed": "2/5",
-      "platformsPassed": [
-        "kg",
-        "tx"
-      ],
-      "platformsFailed": [
-        "kw",
-        "wy",
-        "mg"
-      ],
-      "path": "/sources/648d5f515a.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/648d5f515a.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/fish-music1.9.0.js"
-    },
-    {
       "id": "f600412fe0",
       "name": "豆包定制[聚合音源]",
       "title": "lx-source",
@@ -233,11 +211,11 @@
       "status": "partial",
       "passed": "2/5",
       "platformsPassed": [
-        "tx",
-        "kw"
+        "wy",
+        "tx"
       ],
       "platformsFailed": [
-        "wy",
+        "kw",
         "kg",
         "mg"
       ],
@@ -349,47 +327,26 @@
       "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E6%BA%AF%E9%9F%B3%E9%9F%B3%E6%BA%90_v1.js"
     },
     {
-      "id": "5b1c5dcdb2",
-      "name": "屿溪-终章（修复版）",
-      "title": "屿溪终章修复V1",
-      "version": "0.1.0",
-      "author": "屿溪（接口修复：Kodi）",
+      "id": "b63bd95c38",
+      "name": "全豆要[聚合音源]",
+      "title": "全豆要-聚合音源-V4.1（酷狗挂了）",
+      "version": "v4.1",
+      "author": "全豆要 and Gemini优化 Toskysun去混淆 TZB679兼容性处理，修复部分平台播放无法获取链接语音问题",
       "category": "一般",
-      "status": "partial",
-      "passed": "1/4",
-      "platformsPassed": [
-        "kw"
-      ],
-      "platformsFailed": [
-        "wy",
-        "tx",
-        "kg"
-      ],
-      "path": "/sources/5b1c5dcdb2.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/5b1c5dcdb2.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E5%B1%BF%E6%BA%AA%E7%BB%88%E7%AB%A0%E4%BF%AE%E5%A4%8DV1.js"
-    },
-    {
-      "id": "b1a8262629",
-      "name": "Hei Music聚合源",
-      "title": "d0947a4fe4",
-      "version": "v2.2.2-261031-fix",
-      "author": "Compile by CatXiaolan",
-      "category": "标准",
       "status": "partial",
       "passed": "1/5",
       "platformsPassed": [
-        "tx"
+        "wy"
       ],
       "platformsFailed": [
+        "tx",
         "kw",
         "kg",
-        "wy",
         "mg"
       ],
-      "path": "/sources/b1a8262629.js",
-      "url": "https://cf-anheplayer-a04.pages.dev/sources/b1a8262629.js",
-      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E6%A0%87%E5%87%86/d0947a4fe4.js"
+      "path": "/sources/b63bd95c38.js",
+      "url": "https://cf-anheplayer-a04.pages.dev/sources/b63bd95c38.js",
+      "fallbackUrl": "https://raw.githubusercontent.com/lovesummersky/cf-anheplayer/main/sources/%E4%B8%80%E8%88%AC/%E5%85%A8%E8%B1%86%E8%A6%81-%E8%81%9A%E5%90%88%E9%9F%B3%E6%BA%90-V4.1%EF%BC%88%E9%85%B7%E7%8B%97%E6%8C%82%E4%BA%86%EF%BC%89.js"
     },
     {
       "id": "2ddb3474ec",
