@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T16:05:22.727Z",
-  "nextCheckAt": "2026-12-30T20:11:53.171Z",
+  "generatedAt": "2026-12-30T22:05:07.626Z",
+  "nextCheckAt": "2026-12-31T02:10:53.866Z",
   "intervalHours": 4,
   "runner": "github-actions",
   "checkScope": "all",
-  "durationMs": 390451,
+  "durationMs": 346248,
   "summary": {
     "total": 46,
     "available": 1,
-    "partial": 18,
-    "unavailable": 27,
+    "partial": 26,
+    "unavailable": 19,
     "untested": 0,
-    "platformsOk": 53,
+    "platformsOk": 63,
     "platformsTested": 197
   },
   "sources": [
@@ -40,7 +40,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 3830,
+          "ms": 7508,
           "error": "客户端授权校验失败，请重新打开 App 后重试",
           "urlHost": null,
           "quality": "128k"
@@ -51,7 +51,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 5442,
+          "ms": 4092,
           "error": "客户端授权校验失败，请重新打开 App 后重试",
           "urlHost": null,
           "quality": "128k"
@@ -62,8 +62,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 588,
-          "error": "fetch failed；ETIMEDOUT（nmobi.kuwo.cn）",
+          "ms": 1289,
+          "error": "parameter error",
           "urlHost": null,
           "quality": "128k"
         },
@@ -73,7 +73,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 910,
+          "ms": 1670,
           "error": "unknow error；HTTP 403（c.wwwweb.top）",
           "urlHost": null,
           "quality": "128k"
@@ -84,15 +84,9 @@
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-30T16:09:32.112Z",
-      "durationMs": 5445,
+      "checkedAt": "2026-12-30T22:08:31.348Z",
+      "durationMs": 7510,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 4
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -335,6 +329,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 4
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 4
@@ -365,7 +365,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2124,
+          "ms": 833,
           "error": "param error",
           "urlHost": null,
           "quality": "128k"
@@ -376,7 +376,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2308,
+          "ms": 1116,
           "error": "param error",
           "urlHost": null,
           "quality": "128k"
@@ -387,7 +387,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 3131,
+          "ms": 1208,
           "error": "param error",
           "urlHost": null,
           "quality": "128k"
@@ -398,7 +398,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2093,
+          "ms": 1142,
           "error": "param error",
           "urlHost": null,
           "quality": "128k"
@@ -409,7 +409,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2408,
+          "ms": 1156,
           "error": "param error",
           "urlHost": null,
           "quality": "128k"
@@ -431,15 +431,9 @@
         "tested": 5,
         "total": 6
       },
-      "checkedAt": "2026-12-30T16:09:32.681Z",
-      "durationMs": 4266,
+      "checkedAt": "2026-12-30T22:08:38.858Z",
+      "durationMs": 2230,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -682,6 +676,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 5
@@ -711,10 +711,10 @@
           "name": "QQ音乐",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "ms": 38654,
-          "error": null,
-          "urlHost": "aqqmusic.tc.qq.com/RS020642zXq93fN26s.mp3",
+          "ok": false,
+          "ms": 40008,
+          "error": "请求超时（20 秒）",
+          "urlHost": null,
           "quality": "128k"
         },
         {
@@ -723,9 +723,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 9424,
+          "ms": 6493,
           "error": null,
-          "urlHost": "m801.music.126.net/20261231001916/775f83fd1eb23ed8b60638a417fca99d…",
+          "urlHost": "m701.music.126.net/20261231061914/a7904a2860c64fb7b71b4779759a7ffe…",
           "quality": "128k"
         },
         {
@@ -734,7 +734,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 547,
+          "ms": 432,
           "error": "拉流失败：HTTP 400",
           "urlHost": null,
           "quality": "128k"
@@ -745,9 +745,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 1936,
+          "ms": 2026,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsandroid.tx.kugou.com/202612310600/bf1b813ed910f601191d6d40af37ee5a/v…",
           "quality": "128k"
         },
         {
@@ -756,26 +756,20 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 14692,
+          "ms": 13279,
           "error": null,
           "urlHost": "freetyst.nf.migu.cn/public/product11th/product48/2026/11/1212/2019%…",
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 4,
+        "ok": 3,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:08:53.453Z",
-      "durationMs": 38659,
+      "checkedAt": "2026-12-30T22:07:51.336Z",
+      "durationMs": 40012,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -1020,6 +1014,12 @@
           "at": "2026-12-30T16:05:22.727Z",
           "status": "partial",
           "ok": 4,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 3,
           "tested": 5
         }
       ]
@@ -1048,9 +1048,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 5134,
+          "ms": 1474,
           "error": null,
-          "urlHost": "m801.music.126.net/20261231003421/1b952148e020ea701bb2bafabb4c7072…",
+          "urlHost": "m701.music.126.net/20261231061914/a7904a2860c64fb7b71b4779759a7ffe…",
           "quality": "128k"
         },
         {
@@ -1059,8 +1059,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 8282,
-          "error": "所有接口均失败: ChKSz QQ: ChKSz未配置apikey; vkeys QQ: 系统运行错误！; 星海后端: 该音源仅对认证用户开放：请使用卡密、星海 App、网页端，或更新LX插件到最新版; 星海后端(备): 该音源仅对认证用户开放：请使用卡密、星海 App、网页端，或更新LX插件到最新版",
+          "ms": 4640,
+          "error": "所有接口均失败: ChKSz QQ: ChKSz未配置apikey; vkeys QQ: 系统运行错误！Undefined property: stdClass::$data在/opt/app/Utils/Music/Tencent/TencentMusic.php中的第217行。; 星海后端: 该音源仅对认证用户开放：请使用卡密、星海 App、网页端，或更新LX插件到最新版; 星海后端(备): 该音源仅对认证用户开放：请使用卡密、星海 App、网页端，或更新LX插件到最新版",
           "urlHost": null,
           "quality": "128k"
         },
@@ -1070,7 +1070,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3333,
+          "ms": 3453,
           "error": null,
           "urlHost": "yy.zddyr.top/lx/api/kwplay.php",
           "quality": "128k"
@@ -1081,9 +1081,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 1552,
+          "ms": 1395,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsandroid.tx.kugou.com/202612310600/bf1b813ed910f601191d6d40af37ee5a/v…",
           "quality": "128k"
         },
         {
@@ -1092,7 +1092,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 5919,
+          "ms": 6212,
           "error": null,
           "urlHost": "freetyst.nf.migu.cn/public/product11th/product48/2026/11/1212/2019%…",
           "quality": "128k"
@@ -1103,15 +1103,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:09:36.946Z",
-      "durationMs": 8284,
+      "checkedAt": "2026-12-30T22:08:41.088Z",
+      "durationMs": 6218,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -1354,6 +1348,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "partial",
+          "ok": 4,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "partial",
           "ok": 4,
           "tested": 5
@@ -1384,7 +1384,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 15800,
+          "ms": 17896,
           "error": null,
           "urlHost": "106.55.0.102/2026-11-22-150024_110711.mp3",
           "quality": "128k"
@@ -1395,8 +1395,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1022,
-          "error": "请求过于频繁，限制3次/1秒，请稍后重试",
+          "ms": 1021,
+          "error": "所有后端均失败（共1个） ikun网易云: ikun网易云: 未知错误；HTTP 403（c.wwwweb.top）",
           "urlHost": null,
           "quality": "128k"
         },
@@ -1406,7 +1406,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 67,
+          "ms": 459,
           "error": "所有后端均失败（共2个） HelloWorld KW 主API: HelloWorld KW 主API: 不支持音质 HelloWorld KW 备用API: HelloWorld KW 备用API: 未知错误；HTTP 403（c.wwwweb.top）",
           "urlHost": null,
           "quality": "128k"
@@ -1417,9 +1417,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 4214,
+          "ms": 2364,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsdg360.hw.kugou.com/202612310514/129f817141794438c3bdeac03d8d4369/v…",
           "quality": "128k"
         },
         {
@@ -1428,7 +1428,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 24006,
+          "ms": 5303,
           "error": null,
           "urlHost": "freetyst.nf.migu.cn/public/product11th/product48/2026/11/1212/2019%…",
           "quality": "128k"
@@ -1439,8 +1439,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 27014,
-          "error": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT",
+          "ms": 32436,
+          "error": "请求超时（20 秒）",
           "urlHost": null,
           "quality": "128k"
         },
@@ -1472,15 +1472,9 @@
         "tested": 6,
         "total": 8
       },
-      "checkedAt": "2026-12-30T16:09:05.609Z",
-      "durationMs": 27077,
+      "checkedAt": "2026-12-30T22:08:09.988Z",
+      "durationMs": 32498,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 6
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -1723,6 +1717,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "partial",
+          "ok": 3,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "partial",
           "ok": 3,
           "tested": 6
@@ -1753,7 +1753,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1065,
+          "ms": 541,
           "error": "所有API均失败(128k) [resolve-url:不支持128k | mobi.s:响应中未找到有效链接]",
           "urlHost": null,
           "quality": "128k"
@@ -1764,9 +1764,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3545,
+          "ms": 938,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsdg360.hw.kugou.com/202612310514/129f817141794438c3bdeac03d8d4369/v…",
           "quality": "128k"
         },
         {
@@ -1775,8 +1775,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 28405,
-          "error": "音源请求失败；UND_ERR_CONNECT_TIMEOUT（tang.api.s01s.cn）",
+          "ms": 37515,
+          "error": "音源请求失败；HTTP 522（musicserver.haitangw.cc）",
           "urlHost": null,
           "quality": "128k"
         },
@@ -1786,9 +1786,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 7154,
+          "ms": 2532,
           "error": null,
-          "urlHost": "m801.music.126.net/20261231001916/775f83fd1eb23ed8b60638a417fca99d…",
+          "urlHost": "m701.music.126.net/20261231061914/a7904a2860c64fb7b71b4779759a7ffe…",
           "quality": "128k"
         },
         {
@@ -1796,10 +1796,10 @@
           "name": "咪咕",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 7519,
-          "error": "拉流网络失败：ENETUNREACH",
-          "urlHost": null,
+          "ok": true,
+          "ms": 3684,
+          "error": null,
+          "urlHost": "freetyst.nf.migu.cn/public/product11th/product48/2026/11/1212/2019%…",
           "quality": "128k"
         },
         {
@@ -1815,19 +1815,13 @@
         }
       ],
       "stats": {
-        "ok": 2,
+        "ok": 3,
         "tested": 5,
         "total": 6
       },
-      "checkedAt": "2026-12-30T16:08:25.043Z",
-      "durationMs": 28410,
+      "checkedAt": "2026-12-30T22:07:13.816Z",
+      "durationMs": 37521,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -2072,6 +2066,12 @@
           "at": "2026-12-30T16:05:22.727Z",
           "status": "partial",
           "ok": 2,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 3,
           "tested": 5
         }
       ]
@@ -2100,9 +2100,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3272,
+          "ms": 1519,
           "error": null,
-          "urlHost": "m801.music.126.net/20261231001916/775f83fd1eb23ed8b60638a417fca99d…",
+          "urlHost": "m701.music.126.net/20261231061914/a7904a2860c64fb7b71b4779759a7ffe…",
           "quality": "128k"
         },
         {
@@ -2111,7 +2111,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 5775,
+          "ms": 3874,
           "error": "后端失败: 统一上游请求失败：upstream HTTP 503",
           "urlHost": null,
           "quality": "128k"
@@ -2122,9 +2122,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2859,
+          "ms": 2280,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsandroid.tx.kugou.com/202612310600/bf1b813ed910f601191d6d40af37ee5a/v…",
           "quality": "128k"
         },
         {
@@ -2133,7 +2133,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 4645,
+          "ms": 3407,
           "error": null,
           "urlHost": "yy1.zddyr.top/lx/api/kwplay.php",
           "quality": "128k"
@@ -2144,7 +2144,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 7253,
+          "ms": 3433,
           "error": null,
           "urlHost": "freetyst.nf.migu.cn/public/product11th/product48/2026/11/1212/2019%…",
           "quality": "128k"
@@ -2155,8 +2155,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 34344,
-          "error": "汽水后端失败: This operation was aborted；This operation was aborted（yy.zddyr.top）",
+          "ms": 34674,
+          "error": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
         }
@@ -2166,15 +2166,9 @@
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-30T16:08:31.251Z",
-      "durationMs": 34353,
+      "checkedAt": "2026-12-30T22:07:35.301Z",
+      "durationMs": 34683,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 6
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -2420,6 +2414,12 @@
           "status": "partial",
           "ok": 4,
           "tested": 6
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 4,
+          "tested": 6
         }
       ]
     },
@@ -2437,7 +2437,7 @@
       "description": "聚合音源，进群链接 https://t.me/gydjlfk",
       "homepage": null,
       "expire": null,
-      "status": "unavailable",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -2447,7 +2447,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2739,
+          "ms": 3105,
           "error": "所有音源均失败；HTTP 404（music.nxinxz.com）",
           "urlHost": null,
           "quality": "128k"
@@ -2458,7 +2458,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 6454,
+          "ms": 4155,
           "error": "所有音源均失败；HTTP 404（music.nxinxz.com）",
           "urlHost": null,
           "quality": "128k"
@@ -2468,10 +2468,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 1523,
-          "error": "拉流失败：HTTP 410",
-          "urlHost": null,
+          "ok": true,
+          "ms": 995,
+          "error": null,
+          "urlHost": "kw-er.kuwo.cn/5a99dcca0f029f947886393d05927685/6b3564f7/resou…",
           "quality": "128k"
         },
         {
@@ -2480,8 +2480,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 10582,
-          "error": "所有音源均失败；This operation was aborted（music.haitangw.cc）",
+          "ms": 2993,
+          "error": "所有音源均失败；HTTP 404（music.nxinxz.com）",
           "urlHost": null,
           "quality": "128k"
         },
@@ -2491,7 +2491,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 5945,
+          "ms": 3633,
           "error": "所有音源均失败；HTTP 404（music.nxinxz.com）",
           "urlHost": null,
           "quality": "128k"
@@ -2502,26 +2502,20 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2303,
+          "ms": 1884,
           "error": "所有音源均失败",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 0,
+        "ok": 1,
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-30T16:08:14.451Z",
-      "durationMs": 10592,
+      "checkedAt": "2026-12-30T22:07:09.654Z",
+      "durationMs": 4160,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 6
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -2766,6 +2760,12 @@
           "at": "2026-12-30T16:05:22.727Z",
           "status": "unavailable",
           "ok": 0,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 1,
           "tested": 6
         }
       ]
@@ -2794,7 +2794,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 250,
+          "ms": 420,
           "error": "拉流网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
@@ -2805,7 +2805,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 148,
+          "ms": 320,
           "error": "拉流网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
@@ -2816,7 +2816,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 367,
+          "ms": 619,
           "error": "拉流网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
@@ -2827,7 +2827,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1205,
+          "ms": 1637,
           "error": "咪咕找不到",
           "urlHost": null,
           "quality": "128k"
@@ -2838,15 +2838,9 @@
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-30T16:06:38.108Z",
-      "durationMs": 1207,
+      "checkedAt": "2026-12-30T22:06:26.477Z",
+      "durationMs": 1639,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 4
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -3089,6 +3083,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 4
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 4
@@ -3119,7 +3119,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 16819,
+          "ms": 13630,
           "error": null,
           "urlHost": "aqqmusic.tc.qq.com/RS02061h3Mvx03cq59.mp3",
           "quality": "128k"
@@ -3130,9 +3130,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2516,
+          "ms": 1954,
           "error": null,
-          "urlHost": "m801.music.126.net/20261231001916/775f83fd1eb23ed8b60638a417fca99d…",
+          "urlHost": "m701.music.126.net/20261231061914/a7904a2860c64fb7b71b4779759a7ffe…",
           "quality": "128k"
         },
         {
@@ -3141,7 +3141,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2081,
+          "ms": 2265,
           "error": null,
           "urlHost": "yy.zddyr.top/lx/api/kwplay.php",
           "quality": "128k"
@@ -3152,9 +3152,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3548,
+          "ms": 1701,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsandroid.tx.kugou.com/202612310600/bf1b813ed910f601191d6d40af37ee5a/v…",
           "quality": "128k"
         },
         {
@@ -3163,7 +3163,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 14045,
+          "ms": 12038,
           "error": null,
           "urlHost": "freetyst.nf.migu.cn/public/product11th/product48/2026/11/1212/2019%…",
           "quality": "128k"
@@ -3174,15 +3174,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:07:04.591Z",
-      "durationMs": 16823,
+      "checkedAt": "2026-12-30T22:06:38.577Z",
+      "durationMs": 13635,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -3425,6 +3419,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "available",
+          "ok": 5,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "available",
           "ok": 5,
           "tested": 5
@@ -3454,15 +3454,9 @@
         "tested": 0,
         "total": 0
       },
-      "checkedAt": "2026-12-30T16:07:50.439Z",
-      "durationMs": 12003,
+      "checkedAt": "2026-12-30T22:06:53.229Z",
+      "durationMs": 12002,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 0
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -3705,6 +3699,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 0
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 0
@@ -3735,7 +3735,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 18528,
+          "ms": 13195,
           "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
@@ -3746,7 +3746,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 22240,
+          "ms": 16338,
           "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
@@ -3757,7 +3757,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 12284,
+          "ms": 3053,
           "error": "拉流失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
@@ -3768,8 +3768,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 11182,
-          "error": "拉流失败：HTTP 522",
+          "ms": 5292,
+          "error": "拉流失败：HTTP 520",
           "urlHost": null,
           "quality": "128k"
         },
@@ -3779,8 +3779,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 11841,
-          "error": "拉流失败：HTTP 520",
+          "ms": 10983,
+          "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
         }
@@ -3790,15 +3790,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:06:39.316Z",
-      "durationMs": 25276,
+      "checkedAt": "2026-12-30T22:06:27.718Z",
+      "durationMs": 19375,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -4041,6 +4035,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 5
@@ -4071,7 +4071,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 8399,
+          "ms": 4421,
           "error": null,
           "urlHost": "isure6.stream.qqmusic.qq.com/C600002thQK83lEc2Q.m4a",
           "quality": "128k"
@@ -4081,10 +4081,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 12004,
-          "error": "取链超过 6 秒，已停止等待；This operation was aborted（search.kuwo.cn）",
-          "urlHost": null,
+          "ok": true,
+          "ms": 4382,
+          "error": null,
+          "urlHost": "m801.music.126.net/20261231063208/151fe76c4ed977a22d8b6b7233f543e3…",
           "quality": "128k"
         },
         {
@@ -4093,7 +4093,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1783,
+          "ms": 883,
           "error": "当前歌曲未找到可播链接：wwwweb:kw:128k: HTTP 403；kuwo-direct:128k: 该接口无可用歌曲；HTTP 403（c.wwwweb.top）",
           "urlHost": null,
           "quality": "128k"
@@ -4104,26 +4104,20 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 8235,
+          "ms": 2990,
           "error": "当前歌曲未找到可播链接：wwwweb:kg:128k: HTTP 403；kg-webapi:128k: 酷狗接口没有返回播放地址；kg-mobile:128k: 酷狗 playInfo 没有返回播放地址；same-song:wwwweb:128k: 没有找到歌名、歌手和版本一致的备用歌曲；same-song:kuwo-direct:128k: 没有找到歌名、歌手和版本一致的备用歌曲；HTTP 403（c.wwwweb.top）",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 1,
+        "ok": 2,
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-30T16:08:02.443Z",
-      "durationMs": 12007,
+      "checkedAt": "2026-12-30T22:07:05.231Z",
+      "durationMs": 4424,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 2,
-          "tested": 4
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -4368,6 +4362,12 @@
           "at": "2026-12-30T16:05:22.727Z",
           "status": "partial",
           "ok": 1,
+          "tested": 4
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 2,
           "tested": 4
         }
       ]
@@ -4395,10 +4395,10 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 4502,
-          "error": "拉流失败：HTTP 404",
-          "urlHost": null,
+          "ok": true,
+          "ms": 777,
+          "error": null,
+          "urlHost": "m701.music.126.net/20261231063110/a6d4a31121ebd1afcea1fa8e1599438c…",
           "quality": "128k"
         },
         {
@@ -4407,7 +4407,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 7198,
+          "ms": 3345,
           "error": "拉流失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
@@ -4417,10 +4417,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "ms": 1812,
-          "error": null,
-          "urlHost": "kw-er.kuwo.cn/9661d733ff43dc46ee57a7660b5d41ad/6b352af4/resou…",
+          "ok": false,
+          "ms": 1561,
+          "error": "拉流失败：HTTP 410",
+          "urlHost": null,
           "quality": "128k"
         },
         {
@@ -4429,8 +4429,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 17665,
-          "error": "拉流网络失败：The operation was aborted due to timeout",
+          "ms": 13872,
+          "error": "拉流返回非音频内容（application/json; charset=utf-8）",
           "urlHost": null,
           "quality": "128k"
         },
@@ -4440,7 +4440,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 6269,
+          "ms": 8832,
           "error": "拉流失败：HTTP 404",
           "urlHost": null,
           "quality": "128k"
@@ -4462,15 +4462,9 @@
         "tested": 5,
         "total": 6
       },
-      "checkedAt": "2026-12-30T16:06:30.700Z",
-      "durationMs": 17674,
+      "checkedAt": "2026-12-30T22:06:10.660Z",
+      "durationMs": 13883,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 2,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -4713,6 +4707,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "partial",
+          "ok": 1,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "partial",
           "ok": 1,
           "tested": 5
@@ -4733,7 +4733,7 @@
       "description": "聚合接口-来源于网络 整理:QZ",
       "homepage": null,
       "expire": "2099-12-31 23:59:59",
-      "status": "unavailable",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -4742,10 +4742,10 @@
           "name": "QQ音乐",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 40002,
-          "error": "请求超时（20 秒）",
-          "urlHost": null,
+          "ok": true,
+          "ms": 1026,
+          "error": null,
+          "urlHost": "isure6.stream.qqmusic.qq.com/C400002MX8Ea4e5RDS.m4a",
           "quality": "128k"
         },
         {
@@ -4754,7 +4754,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2081,
+          "ms": 1152,
           "error": "音源请求失败；HTTP 521（api.cenguigui.cn）",
           "urlHost": null,
           "quality": "128k"
@@ -4765,26 +4765,20 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 10458,
+          "ms": 10457,
           "error": "音源请求失败；UND_ERR_CONNECT_TIMEOUT（kw-api.cenguigui.cn）",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 0,
+        "ok": 1,
         "tested": 3,
         "total": 3
       },
-      "checkedAt": "2026-12-30T16:06:48.375Z",
-      "durationMs": 40005,
+      "checkedAt": "2026-12-30T22:06:28.115Z",
+      "durationMs": 10460,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 3
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -5029,6 +5023,12 @@
           "at": "2026-12-30T16:05:22.727Z",
           "status": "unavailable",
           "ok": 0,
+          "tested": 3
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 1,
           "tested": 3
         }
       ]
@@ -5047,7 +5047,7 @@
       "description": "集成QQ、网易、酷我、咪咕音乐平台 ，QQ群1078955749",
       "homepage": null,
       "expire": null,
-      "status": "unavailable",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -5057,7 +5057,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 9716,
+          "ms": 4006,
           "error": "所有音质尝试均失败；HTTP 404（oiapi.net）",
           "urlHost": null,
           "quality": "128k"
@@ -5068,7 +5068,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1303,
+          "ms": 1117,
           "error": "获取失败",
           "urlHost": null,
           "quality": "128k"
@@ -5078,10 +5078,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 1325,
-          "error": "拉流失败：HTTP 410",
-          "urlHost": null,
+          "ok": true,
+          "ms": 1340,
+          "error": null,
+          "urlHost": "kw-er.kuwo.cn/c9e8d9fc1e3a2bb3b9fe8e58ea04722d/6b3564ef/resou…",
           "quality": "128k"
         },
         {
@@ -5090,26 +5090,20 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1982,
+          "ms": 2045,
           "error": "未找到咪咕音乐链接",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 0,
+        "ok": 1,
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-30T16:07:21.414Z",
-      "durationMs": 9719,
+      "checkedAt": "2026-12-30T22:06:47.093Z",
+      "durationMs": 4008,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 4
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -5354,6 +5348,12 @@
           "at": "2026-12-30T16:05:22.727Z",
           "status": "unavailable",
           "ok": 0,
+          "tested": 4
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 1,
           "tested": 4
         }
       ]
@@ -5372,7 +5372,7 @@
       "description": "基于GD音乐台（music.gdstudio.xyz）的通用音乐源",
       "homepage": null,
       "expire": null,
-      "status": "unavailable",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -5382,8 +5382,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 10001,
-          "error": "所有音质尝试均失败；This operation was aborted（music-api.gdstudio.xyz）",
+          "ms": 364,
+          "error": "所有音质尝试均失败；HTTP 400（music-api.gdstudio.xyz）",
           "urlHost": null,
           "quality": "128k"
         },
@@ -5392,27 +5392,21 @@
           "name": "网易云",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 20001,
-          "error": "所有音质尝试均失败；This operation was aborted（music-api.gdstudio.xyz）",
-          "urlHost": null,
+          "ok": true,
+          "ms": 913,
+          "error": null,
+          "urlHost": "m801.music.126.net/20261231063152/5d9d443d6a48ba6e250201d295dbb664…",
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 0,
+        "ok": 1,
         "tested": 2,
         "total": 2
       },
-      "checkedAt": "2026-12-30T16:07:31.132Z",
-      "durationMs": 20104,
+      "checkedAt": "2026-12-30T22:06:52.211Z",
+      "durationMs": 1017,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 2
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -5657,6 +5651,12 @@
           "at": "2026-12-30T16:05:22.727Z",
           "status": "unavailable",
           "ok": 0,
+          "tested": 2
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 1,
           "tested": 2
         }
       ]
@@ -5675,7 +5675,7 @@
       "description": "多平台稳定获取播放链接，无调试日志",
       "homepage": "https://lxmusic.toside.cn/mobile/custom-source",
       "expire": null,
-      "status": "unavailable",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -5685,7 +5685,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 4185,
+          "ms": 1479,
           "error": "音源请求失败；HTTP 404（api.injahow.cn）",
           "urlHost": null,
           "quality": "128k"
@@ -5695,10 +5695,10 @@
           "name": "QQ音乐",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 22056,
-          "error": "音源请求失败；ECONNRESET（cyapi.top）",
-          "urlHost": null,
+          "ok": true,
+          "ms": 937,
+          "error": null,
+          "urlHost": "isure6.stream.qqmusic.qq.com/C400002MX8Ea4e5RDS.m4a",
           "quality": "128k"
         },
         {
@@ -5707,26 +5707,20 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 10416,
+          "ms": 10444,
           "error": "音源请求失败；UND_ERR_CONNECT_TIMEOUT（kw-api.cenguigui.cn）",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 0,
+        "ok": 1,
         "tested": 3,
         "total": 3
       },
-      "checkedAt": "2026-12-30T16:07:28.379Z",
-      "durationMs": 22059,
+      "checkedAt": "2026-12-30T22:06:51.102Z",
+      "durationMs": 10449,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 3
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -5971,6 +5965,12 @@
           "at": "2026-12-30T16:05:22.727Z",
           "status": "unavailable",
           "ok": 0,
+          "tested": 3
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 1,
           "tested": 3
         }
       ]
@@ -5989,7 +5989,7 @@
       "description": "聚合星海/溯音/CHKSZ/长青/念心/Huibq等10+API后端，多源自动回退",
       "homepage": null,
       "expire": null,
-      "status": "unavailable",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -5999,7 +5999,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 37126,
+          "ms": 32195,
           "error": "所有音源均失败: CHKSZ所有音质失败; HTTP 403; 溯音163获取失败; 长青SVIP: HTTP 404; 收集聚合: HTTP 521; 念心SVIP: HTTP 404; 星海备: 请求错误: fetch failed; Huibq: 请求错误: This operation was aborted; HYWmusic: 请求错误: fetch failed; fish-music: fish-music获取失败; 汽水VIP: HTTP 404；HTTP …",
           "urlHost": null,
           "quality": "128k"
@@ -6009,10 +6009,10 @@
           "name": "QQ音乐",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 40006,
-          "error": "请求超时（20 秒）",
-          "urlHost": null,
+          "ok": true,
+          "ms": 2522,
+          "error": null,
+          "urlHost": "isure6.stream.qqmusic.qq.com/C400002MX8Ea4e5RDS.m4a",
           "quality": "128k"
         },
         {
@@ -6020,10 +6020,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 2640,
-          "error": "拉流失败：HTTP 410",
-          "urlHost": null,
+          "ok": true,
+          "ms": 1500,
+          "error": null,
+          "urlHost": "kw-er.kuwo.cn/5a99dcca0f029f947886393d05927685/6b3564f7/resou…",
           "quality": "128k"
         },
         {
@@ -6032,7 +6032,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 27007,
+          "ms": 24010,
           "error": "所有音源均失败: HTTP 429; 长青未返回URL; zrcdy所有搜索词失败; HTTP 404; HTTP 403; 请求错误: fetch failed; 请求错误: This operation was aborted; 请求错误: fetch failed; fish-music获取失败；This operation was aborted（lxmusicapi.onrender.com）",
           "urlHost": null,
           "quality": "128k"
@@ -6043,26 +6043,20 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 33364,
+          "ms": 33734,
           "error": "所有音源均失败: HTTP 403; 溯音咪咕失败; HTTP 404; 念心SVIP: HTTP 404; 星海备: 请求错误: fetch failed; Huibq: 请求错误: This operation was aborted; HYWmusic: 请求错误: fetch failed; fish-music: fish-music获取失败；ENOTFOUND（music.bxa241d4.shop）",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 0,
+        "ok": 2,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:07:51.238Z",
-      "durationMs": 40014,
+      "checkedAt": "2026-12-30T22:07:01.550Z",
+      "durationMs": 33751,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -6307,6 +6301,12 @@
           "at": "2026-12-30T16:05:22.727Z",
           "status": "unavailable",
           "ok": 0,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 2,
           "tested": 5
         }
       ]
@@ -6335,9 +6335,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2636,
+          "ms": 719,
           "error": null,
-          "urlHost": "m801.music.126.net/20261231001916/775f83fd1eb23ed8b60638a417fca99d…",
+          "urlHost": "m701.music.126.net/20261231061914/a7904a2860c64fb7b71b4779759a7ffe…",
           "quality": "128k"
         },
         {
@@ -6346,7 +6346,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2555,
+          "ms": 1476,
           "error": "无可用播放链接：QQ 无播放权限(104003)",
           "urlHost": null,
           "quality": "128k"
@@ -6357,9 +6357,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3920,
+          "ms": 1413,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsandroid.tx.kugou.com/202612310600/bf1b813ed910f601191d6d40af37ee5a/v…",
           "quality": "128k"
         },
         {
@@ -6368,7 +6368,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3298,
+          "ms": 1928,
           "error": null,
           "urlHost": "yy.zddyr.top/lx/api/kwplay.php",
           "quality": "128k"
@@ -6379,15 +6379,9 @@
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-30T16:06:34.183Z",
-      "durationMs": 3925,
+      "checkedAt": "2026-12-30T22:06:24.545Z",
+      "durationMs": 1932,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 4
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -6630,6 +6624,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "partial",
+          "ok": 3,
+          "tested": 4
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "partial",
           "ok": 3,
           "tested": 4
@@ -6660,7 +6660,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1473,
+          "ms": 849,
           "error": "unknow error；HTTP 403（c.wwwweb.top）",
           "urlHost": null,
           "quality": "128k"
@@ -6671,8 +6671,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1065,
-          "error": "fetch failed；ETIMEDOUT（nmobi.kuwo.cn）",
+          "ms": 1116,
+          "error": "This resource is not available in your region or country due to copyright protection；UND_ERR_SOCKET（www.97abc.com）",
           "urlHost": null,
           "quality": "128k"
         },
@@ -6682,9 +6682,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 1962,
+          "ms": 1715,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsandroid.tx.kugou.com/202612310600/bf1b813ed910f601191d6d40af37ee5a/v…",
           "quality": "128k"
         },
         {
@@ -6693,7 +6693,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1743,
+          "ms": 1433,
           "error": "咪咕接口无基础128k播放地址",
           "urlHost": null,
           "quality": "128k"
@@ -6704,15 +6704,9 @@
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-30T16:05:24.491Z",
-      "durationMs": 2044,
+      "checkedAt": "2026-12-30T22:05:08.765Z",
+      "durationMs": 1801,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 4
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -6955,6 +6949,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "partial",
+          "ok": 1,
+          "tested": 4
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "partial",
           "ok": 1,
           "tested": 4
@@ -6985,8 +6985,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 3496,
-          "error": "kw nuoweida failed: This resource is not available in your region or country due to copyright protection；ETIMEDOUT（mobi.kuwo.cn）",
+          "ms": 2055,
+          "error": "kw nuoweida failed: This resource is not available in your region or country due to copyright protection",
           "urlHost": null,
           "quality": "128k"
         },
@@ -6996,7 +6996,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 5777,
+          "ms": 3389,
           "error": "strict cross-source match failed: no match；HTTP 404（music.haitangw.cc）",
           "urlHost": null,
           "quality": "128k"
@@ -7007,9 +7007,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 5533,
+          "ms": 2787,
           "error": null,
-          "urlHost": "car-er.kuwo.cn/d22dd572974692f77d83a5ba1314eff9/6b352bcb/resou…",
+          "urlHost": "car-er.kuwo.cn/e90939d4241a9c72acec39c163059e49/6b358018/resou…",
           "quality": "128k"
         },
         {
@@ -7018,7 +7018,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 17454,
+          "ms": 14061,
           "error": null,
           "urlHost": "isure6.stream.qqmusic.qq.com/C400002MX8Ea4e5RDS.m4a",
           "quality": "128k"
@@ -7029,7 +7029,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 12955,
+          "ms": 17398,
           "error": "This operation was aborted；This operation was aborted（c.y.qq.com）",
           "urlHost": null,
           "quality": "128k"
@@ -7040,15 +7040,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:05:26.538Z",
-      "durationMs": 17509,
+      "checkedAt": "2026-12-30T22:05:10.568Z",
+      "durationMs": 17460,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 2,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -7291,6 +7285,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "partial",
+          "ok": 2,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "partial",
           "ok": 2,
           "tested": 5
@@ -7321,7 +7321,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 100,
+          "ms": 129,
           "error": "Invalid search response；HTTP 403（music-api.gdstudio.xyz）",
           "urlHost": null,
           "quality": "128k"
@@ -7332,7 +7332,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 60,
+          "ms": 77,
           "error": "Invalid search response；HTTP 403（music-api.gdstudio.xyz）",
           "urlHost": null,
           "quality": "128k"
@@ -7343,7 +7343,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 132,
+          "ms": 90,
           "error": "Invalid search response；HTTP 403（music-api.gdstudio.xyz）",
           "urlHost": null,
           "quality": "128k"
@@ -7354,7 +7354,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 139,
+          "ms": 108,
           "error": "Invalid search response；HTTP 403（music-api.gdstudio.xyz）",
           "urlHost": null,
           "quality": "128k"
@@ -7365,7 +7365,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 99,
+          "ms": 88,
           "error": "Invalid search response；HTTP 403（music-api.gdstudio.xyz）",
           "urlHost": null,
           "quality": "128k"
@@ -7376,15 +7376,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:05:44.044Z",
-      "durationMs": 145,
+      "checkedAt": "2026-12-30T22:05:28.026Z",
+      "durationMs": 132,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -7627,6 +7621,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 5
@@ -7657,7 +7657,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 20024,
+          "ms": 20015,
           "error": "请求超时（20 秒）",
           "urlHost": null,
           "quality": "128k"
@@ -7668,7 +7668,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 40005,
+          "ms": 40004,
           "error": "请求超时（20 秒）",
           "urlHost": null,
           "quality": "128k"
@@ -7679,7 +7679,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 40003,
+          "ms": 40001,
           "error": "请求超时（20 秒）",
           "urlHost": null,
           "quality": "128k"
@@ -7690,7 +7690,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 40002,
+          "ms": 40003,
           "error": "请求超时（20 秒）",
           "urlHost": null,
           "quality": "128k"
@@ -7701,7 +7701,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 40003,
+          "ms": 40004,
           "error": "请求超时（20 秒）",
           "urlHost": null,
           "quality": "128k"
@@ -7712,15 +7712,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:05:22.912Z",
-      "durationMs": 40219,
+      "checkedAt": "2026-12-30T22:05:07.687Z",
+      "durationMs": 40084,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -7966,6 +7960,12 @@
           "status": "unavailable",
           "ok": 0,
           "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 5
         }
       ]
     },
@@ -7993,7 +7993,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 500,
+          "ms": 567,
           "error": "fetch failed；CERT_HAS_EXPIRED（103.79.184.97）",
           "urlHost": null,
           "quality": "128k"
@@ -8004,7 +8004,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1590,
+          "ms": 1064,
           "error": "fetch failed；CERT_HAS_EXPIRED（103.79.184.97）",
           "urlHost": null,
           "quality": "128k"
@@ -8015,7 +8015,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1474,
+          "ms": 1002,
           "error": "fetch failed；CERT_HAS_EXPIRED（103.79.184.97）",
           "urlHost": null,
           "quality": "128k"
@@ -8026,7 +8026,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1314,
+          "ms": 867,
           "error": "fetch failed；CERT_HAS_EXPIRED（103.79.184.97）",
           "urlHost": null,
           "quality": "128k"
@@ -8037,7 +8037,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1498,
+          "ms": 1083,
           "error": "fetch failed；CERT_HAS_EXPIRED（103.79.184.97）",
           "urlHost": null,
           "quality": "128k"
@@ -8081,7 +8081,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1532,
+          "ms": 972,
           "error": "fetch failed；CERT_HAS_EXPIRED（103.79.184.97）",
           "urlHost": null,
           "quality": "128k"
@@ -8092,15 +8092,9 @@
         "tested": 6,
         "total": 9
       },
-      "checkedAt": "2026-12-30T16:05:22.729Z",
-      "durationMs": 1760,
+      "checkedAt": "2026-12-30T22:05:07.628Z",
+      "durationMs": 1136,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 6
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -8343,6 +8337,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 6
@@ -8373,8 +8373,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 6460,
-          "error": "QQ音乐接口无可用地址；HTTP 403（v.yuafeng.cn）",
+          "ms": 2454,
+          "error": "QQ音乐接口无可用地址；UND_ERR_SOCKET（www.97abc.com）",
           "urlHost": null,
           "quality": "128k"
         },
@@ -8384,7 +8384,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1744,
+          "ms": 1309,
           "error": "请求限流：2秒内仅允许4次播放解析请求，请稍后再试；UND_ERR_SOCKET（www.97abc.com）",
           "urlHost": null,
           "quality": "128k"
@@ -8395,8 +8395,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1540,
-          "error": "fetch failed；ETIMEDOUT（nmobi.kuwo.cn）",
+          "ms": 1377,
+          "error": "This resource is not available in your region or country due to copyright protection；UND_ERR_SOCKET（www.97abc.com）",
           "urlHost": null,
           "quality": "128k"
         },
@@ -8406,9 +8406,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 1802,
+          "ms": 1652,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsandroid.tx.kugou.com/202612310600/bf1b813ed910f601191d6d40af37ee5a/v…",
           "quality": "128k"
         },
         {
@@ -8417,7 +8417,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2731,
+          "ms": 2075,
           "error": "专辑响应没有songItems数组；UND_ERR_SOCKET（www.97abc.com）",
           "urlHost": null,
           "quality": "128k"
@@ -8428,15 +8428,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:05:44.190Z",
-      "durationMs": 6497,
+      "checkedAt": "2026-12-30T22:05:28.157Z",
+      "durationMs": 2493,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -8679,6 +8673,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "partial",
+          "ok": 1,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "partial",
           "ok": 1,
           "tested": 5
@@ -8720,9 +8720,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 13325,
+          "ms": 2651,
           "error": null,
-          "urlHost": "m701.music.126.net/20261231002655/e13a15360d3b957eaa7d8b28bb72a2ae…",
+          "urlHost": "m701.music.126.net/20261231063032/07f39abff3f48088f5bf12ffb018ea60…",
           "quality": "128k"
         },
         {
@@ -8731,7 +8731,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2185,
+          "ms": 1435,
           "error": "拉流失败：HTTP 400",
           "urlHost": null,
           "quality": "128k"
@@ -8742,9 +8742,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 11292,
+          "ms": 2823,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsdg360.hw.kugou.com/202612310514/129f817141794438c3bdeac03d8d4369/v…",
           "quality": "128k"
         },
         {
@@ -8753,7 +8753,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 40003,
+          "ms": 40001,
           "error": "请求超时（20 秒）",
           "urlHost": null,
           "quality": "128k"
@@ -8764,15 +8764,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:05:50.687Z",
-      "durationMs": 40012,
+      "checkedAt": "2026-12-30T22:05:30.649Z",
+      "durationMs": 40010,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -9015,6 +9009,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "partial",
+          "ok": 2,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "partial",
           "ok": 2,
           "tested": 5
@@ -9044,10 +9044,10 @@
           "name": "QQ音乐",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "ms": 13992,
-          "error": null,
-          "urlHost": "106.55.0.102/2026-11-22-150024_110711.mp3",
+          "ok": false,
+          "ms": 40001,
+          "error": "请求超时（20 秒）",
+          "urlHost": null,
           "quality": "128k"
         },
         {
@@ -9056,9 +9056,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 5015,
+          "ms": 3674,
           "error": null,
-          "urlHost": "m801.music.126.net/20261231001916/775f83fd1eb23ed8b60638a417fca99d…",
+          "urlHost": "m701.music.126.net/20261231061914/a7904a2860c64fb7b71b4779759a7ffe…",
           "quality": "128k"
         },
         {
@@ -9066,10 +9066,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 6025,
-          "error": "拉流网络失败：ETIMEDOUT",
-          "urlHost": null,
+          "ok": true,
+          "ms": 5035,
+          "error": null,
+          "urlHost": "yy.zddyr.top/lx/api/kwplay.php",
           "quality": "128k"
         },
         {
@@ -9078,9 +9078,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3572,
+          "ms": 4170,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsandroid.tx.kugou.com/202612310600/bf1b813ed910f601191d6d40af37ee5a/v…",
           "quality": "128k"
         },
         {
@@ -9089,7 +9089,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 18514,
+          "ms": 16296,
           "error": null,
           "urlHost": "freetyst.nf.migu.cn/public/product11th/product48/2026/11/1212/2019%…",
           "quality": "128k"
@@ -9100,8 +9100,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 31231,
-          "error": "拉流网络失败：The operation was aborted due to timeout",
+          "ms": 24405,
+          "error": "所有后端均失败（共 2 个） 星海汽水主线路: 请求超时 10000ms 星海汽水备用线路: 请求超时 10000ms；This operation was aborted（yy.zddyr.top）",
           "urlHost": null,
           "quality": "128k"
         }
@@ -9111,15 +9111,9 @@
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-30T16:06:02.948Z",
-      "durationMs": 31235,
+      "checkedAt": "2026-12-30T22:05:47.712Z",
+      "durationMs": 40005,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 6
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -9362,6 +9356,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "partial",
+          "ok": 4,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "partial",
           "ok": 4,
           "tested": 6
@@ -9392,7 +9392,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 21356,
+          "ms": 23062,
           "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
@@ -9403,7 +9403,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 21471,
+          "ms": 21567,
           "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
@@ -9414,7 +9414,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 22235,
+          "ms": 21715,
           "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
@@ -9425,7 +9425,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 11305,
+          "ms": 11433,
           "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
@@ -9436,7 +9436,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 22257,
+          "ms": 22284,
           "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
@@ -9447,15 +9447,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:10:42.373Z",
-      "durationMs": 22784,
+      "checkedAt": "2026-12-30T22:09:47.496Z",
+      "durationMs": 23484,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -9698,6 +9692,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 5
@@ -9728,7 +9728,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 100,
+          "ms": 27,
           "error": "音源请求失败；HTTP 404（97.64.37.235）",
           "urlHost": null,
           "quality": "128k"
@@ -9739,7 +9739,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 152,
+          "ms": 57,
           "error": "音源请求失败；HTTP 404（97.64.37.235）",
           "urlHost": null,
           "quality": "128k"
@@ -9750,7 +9750,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 149,
+          "ms": 35,
           "error": "音源请求失败；HTTP 404（97.64.37.235）",
           "urlHost": null,
           "quality": "128k"
@@ -9761,7 +9761,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 171,
+          "ms": 38,
           "error": "音源请求失败；HTTP 404（97.64.37.235）",
           "urlHost": null,
           "quality": "128k"
@@ -9772,7 +9772,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 167,
+          "ms": 42,
           "error": "音源请求失败；HTTP 404（97.64.37.235）",
           "urlHost": null,
           "quality": "128k"
@@ -9783,15 +9783,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:10:48.152Z",
-      "durationMs": 387,
+      "checkedAt": "2026-12-30T22:09:59.755Z",
+      "durationMs": 115,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -10034,6 +10028,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 5
@@ -10064,7 +10064,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 50,
+          "ms": 13,
           "error": "音源请求失败；HTTP 404（97.64.37.235）",
           "urlHost": null,
           "quality": "128k"
@@ -10075,15 +10075,9 @@
         "tested": 1,
         "total": 1
       },
-      "checkedAt": "2026-12-30T16:10:48.503Z",
-      "durationMs": 135,
+      "checkedAt": "2026-12-30T22:09:59.858Z",
+      "durationMs": 101,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 1
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -10326,6 +10320,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 1
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 1
@@ -10356,7 +10356,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 163,
+          "ms": 622,
           "error": "拉流网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
@@ -10367,7 +10367,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 73,
+          "ms": 414,
           "error": "拉流网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
@@ -10378,7 +10378,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 172,
+          "ms": 622,
           "error": "拉流网络失败：ENOTFOUND",
           "urlHost": null,
           "quality": "128k"
@@ -10389,7 +10389,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2131,
+          "ms": 1855,
           "error": "咪咕找不到",
           "urlHost": null,
           "quality": "128k"
@@ -10400,15 +10400,9 @@
         "tested": 4,
         "total": 4
       },
-      "checkedAt": "2026-12-30T16:10:48.665Z",
-      "durationMs": 2185,
+      "checkedAt": "2026-12-30T22:09:59.960Z",
+      "durationMs": 1864,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 4
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -10651,6 +10645,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 4
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 4
@@ -10681,7 +10681,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 20001,
+          "ms": 20002,
           "error": "请求超时（20 秒）",
           "urlHost": null,
           "quality": "128k"
@@ -10692,7 +10692,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 40002,
+          "ms": 40003,
           "error": "请求超时（20 秒）",
           "urlHost": null,
           "quality": "128k"
@@ -10703,7 +10703,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 40002,
+          "ms": 40003,
           "error": "请求超时（20 秒）",
           "urlHost": null,
           "quality": "128k"
@@ -10714,7 +10714,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 40002,
+          "ms": 40003,
           "error": "请求超时（20 秒）",
           "urlHost": null,
           "quality": "128k"
@@ -10736,15 +10736,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:10:50.859Z",
-      "durationMs": 40070,
+      "checkedAt": "2026-12-30T22:10:01.821Z",
+      "durationMs": 40012,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -10987,6 +10981,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 5
@@ -11016,15 +11016,9 @@
         "tested": 0,
         "total": 0
       },
-      "checkedAt": "2026-12-30T16:11:07.471Z",
-      "durationMs": 2379,
+      "checkedAt": "2026-12-30T22:10:11.669Z",
+      "durationMs": 710,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 0
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -11267,6 +11261,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 0
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 0
@@ -11296,15 +11296,9 @@
         "tested": 0,
         "total": 0
       },
-      "checkedAt": "2026-12-30T16:11:07.517Z",
-      "durationMs": 12048,
+      "checkedAt": "2026-12-30T22:10:11.674Z",
+      "durationMs": 12006,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 0
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -11547,6 +11541,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 0
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 0
@@ -11576,15 +11576,9 @@
         "tested": 0,
         "total": 0
       },
-      "checkedAt": "2026-12-30T16:11:21.890Z",
-      "durationMs": 2370,
+      "checkedAt": "2026-12-30T22:10:24.385Z",
+      "durationMs": 709,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 0
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -11827,6 +11821,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 0
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 0
@@ -11847,7 +11847,7 @@
       "description": "迭代9.7版本，聚合 星海/溯音/念心/长青/歌一刀专属汽水音乐，多链路自动回退",
       "homepage": "https://github.com/pdone/lx-music-source#qdy",
       "expire": null,
-      "status": "unavailable",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -11857,7 +11857,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1787,
+          "ms": 803,
           "error": "拉流失败：HTTP 404",
           "urlHost": null,
           "quality": "128k"
@@ -11868,8 +11868,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 23047,
-          "error": "拉流网络失败：The operation was aborted due to timeout",
+          "ms": 2044,
+          "error": "拉流失败：HTTP 403",
           "urlHost": null,
           "quality": "128k"
         },
@@ -11878,10 +11878,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 11152,
-          "error": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT",
-          "urlHost": null,
+          "ok": true,
+          "ms": 2617,
+          "error": null,
+          "urlHost": "musicapi.haitangw.net/music/kw.php",
           "quality": "128k"
         },
         {
@@ -11890,7 +11890,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 13816,
+          "ms": 2701,
           "error": "拉流返回非音频内容（application/json; charset=utf-8）",
           "urlHost": null,
           "quality": "128k"
@@ -11901,7 +11901,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2200,
+          "ms": 7680,
           "error": "拉流失败：HTTP 404",
           "urlHost": null,
           "quality": "128k"
@@ -11919,19 +11919,13 @@
         }
       ],
       "stats": {
-        "ok": 0,
+        "ok": 1,
         "tested": 5,
         "total": 6
       },
-      "checkedAt": "2026-12-30T16:11:21.898Z",
-      "durationMs": 23059,
+      "checkedAt": "2026-12-30T22:10:24.399Z",
+      "durationMs": 7703,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -12176,6 +12170,12 @@
           "at": "2026-12-30T16:05:22.727Z",
           "status": "unavailable",
           "ok": 0,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 1,
           "tested": 5
         }
       ]
@@ -12203,15 +12203,9 @@
         "tested": 0,
         "total": 0
       },
-      "checkedAt": "2026-12-30T16:11:31.266Z",
-      "durationMs": 398,
+      "checkedAt": "2026-12-30T22:10:32.796Z",
+      "durationMs": 707,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 0
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -12454,6 +12448,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 0
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 0
@@ -12484,9 +12484,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2535,
+          "ms": 2431,
           "error": null,
-          "urlHost": "m801.music.126.net/20261231003421/1b952148e020ea701bb2bafabb4c7072…",
+          "urlHost": "m801.music.126.net/20261231063431/c08b4e9c02aa0a60ad226fcc852c69c0…",
           "quality": "128k"
         },
         {
@@ -12495,7 +12495,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 6630,
+          "ms": 4455,
           "error": "QQ 音乐音源部分时段不可用（上游接口收紧），会尽量维持；建议优先使用网易云 / 酷狗 / 酷我 / 咪咕｜后端失败: 统一上游请求失败：upstream HTTP 503",
           "urlHost": null,
           "quality": "128k"
@@ -12506,9 +12506,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 1917,
+          "ms": 2284,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsandroid.tx.kugou.com/202612310600/bf1b813ed910f601191d6d40af37ee5a/v…",
           "quality": "128k"
         },
         {
@@ -12516,10 +12516,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 12264,
-          "error": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT",
-          "urlHost": null,
+          "ok": true,
+          "ms": 3166,
+          "error": null,
+          "urlHost": "yy.kxwa.top/lx/api/kwplay.php",
           "quality": "128k"
         },
         {
@@ -12527,10 +12527,10 @@
           "name": "咪咕",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 8522,
-          "error": "拉流网络失败：ENETUNREACH",
-          "urlHost": null,
+          "ok": true,
+          "ms": 4616,
+          "error": null,
+          "urlHost": "freetyst.nf.migu.cn/public/product11th/product48/2026/11/1212/2019%…",
           "quality": "128k"
         },
         {
@@ -12539,26 +12539,20 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 21764,
-          "error": "汽水后端失败: This operation was aborted；This operation was aborted（yy.kxwa.top）",
+          "ms": 20975,
+          "error": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 2,
+        "ok": 4,
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-30T16:11:31.273Z",
-      "durationMs": 21780,
+      "checkedAt": "2026-12-30T22:10:32.865Z",
+      "durationMs": 21053,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 5,
-          "tested": 6
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -12803,6 +12797,12 @@
           "at": "2026-12-30T16:05:22.727Z",
           "status": "partial",
           "ok": 2,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 4,
           "tested": 6
         }
       ]
@@ -12831,9 +12831,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2922,
+          "ms": 2171,
           "error": null,
-          "urlHost": "m801.music.126.net/20261231003421/1b952148e020ea701bb2bafabb4c7072…",
+          "urlHost": "m701.music.126.net/20261231061914/a7904a2860c64fb7b71b4779759a7ffe…",
           "quality": "128k"
         },
         {
@@ -12842,7 +12842,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 4796,
+          "ms": 4915,
           "error": "后端失败: 统一上游请求失败：upstream HTTP 503",
           "urlHost": null,
           "quality": "128k"
@@ -12853,9 +12853,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2319,
+          "ms": 2122,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsandroid.tx.kugou.com/202612310600/bf1b813ed910f601191d6d40af37ee5a/v…",
           "quality": "128k"
         },
         {
@@ -12864,7 +12864,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 6467,
+          "ms": 3159,
           "error": null,
           "urlHost": "yy.zddyr.top/lx/api/kwplay.php",
           "quality": "128k"
@@ -12875,7 +12875,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 5101,
+          "ms": 4881,
           "error": null,
           "urlHost": "freetyst.nf.migu.cn/public/product11th/product48/2026/11/1212/2019%…",
           "quality": "128k"
@@ -12886,8 +12886,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 17226,
-          "error": "汽水后端失败: This operation was aborted；This operation was aborted（yy.zddyr.top）",
+          "ms": 24983,
+          "error": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
         }
@@ -12897,15 +12897,9 @@
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-30T16:09:37.557Z",
-      "durationMs": 17234,
+      "checkedAt": "2026-12-30T22:08:42.481Z",
+      "durationMs": 24988,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 6
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -13148,6 +13142,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "partial",
+          "ok": 4,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "partial",
           "ok": 4,
           "tested": 6
@@ -13178,7 +13178,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 36553,
+          "ms": 5209,
           "error": null,
           "urlHost": "106.55.0.102/2026-11-22-150024_110711.mp3",
           "quality": "128k"
@@ -13189,8 +13189,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1019,
-          "error": "请求过于频繁，限制3次/1秒，请稍后重试",
+          "ms": 1018,
+          "error": "所有后端均失败（共1个） ikun网易云: ikun网易云: 未知错误；HTTP 403（c.wwwweb.top）",
           "urlHost": null,
           "quality": "128k"
         },
@@ -13200,7 +13200,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 68,
+          "ms": 29,
           "error": "所有后端均失败（共2个） HelloWorld KW 主API: HelloWorld KW 主API: 不支持音质 HelloWorld KW 备用API: HelloWorld KW 备用API: 未知错误；HTTP 403（c.wwwweb.top）",
           "urlHost": null,
           "quality": "128k"
@@ -13211,9 +13211,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 10906,
+          "ms": 2891,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsdg360.hw.kugou.com/202612310514/129f817141794438c3bdeac03d8d4369/v…",
           "quality": "128k"
         },
         {
@@ -13222,7 +13222,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 20144,
+          "ms": 4794,
           "error": null,
           "urlHost": "freetyst.nf.migu.cn/public/product11th/product48/2026/11/1212/2019%…",
           "quality": "128k"
@@ -13233,8 +13233,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 32553,
-          "error": "所有后端均失败（共2个） 星海汽水主线路: 请求超时 10000ms 星海汽水备用线路: 星海汽水备用线路: 上游请求失败（HTTP 0 - Get \"http://183.66.27.22:33931/song/url?id=7676337516358617115&source=qishui&quality=medium&stream=true\": dial tcp 183.66.27.22:33931: i/o timeout）；This operation was ab…",
+          "ms": 32621,
+          "error": "请求超时（20 秒）",
           "urlHost": null,
           "quality": "128k"
         }
@@ -13244,15 +13244,9 @@
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-30T16:09:45.233Z",
-      "durationMs": 36595,
+      "checkedAt": "2026-12-30T22:08:47.309Z",
+      "durationMs": 32671,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 6
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -13498,6 +13492,12 @@
           "status": "partial",
           "ok": 3,
           "tested": 6
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 3,
+          "tested": 6
         }
       ]
     },
@@ -13524,10 +13524,10 @@
           "name": "QQ音乐",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "ms": 11357,
-          "error": null,
-          "urlHost": "106.55.0.102/2026-11-22-150024_110711.mp3",
+          "ok": false,
+          "ms": 40001,
+          "error": "请求超时（20 秒）",
+          "urlHost": null,
           "quality": "128k"
         },
         {
@@ -13536,9 +13536,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 2451,
+          "ms": 2012,
           "error": null,
-          "urlHost": "m801.music.126.net/20261231003421/1b952148e020ea701bb2bafabb4c7072…",
+          "urlHost": "m701.music.126.net/20261231061914/a7904a2860c64fb7b71b4779759a7ffe…",
           "quality": "128k"
         },
         {
@@ -13546,10 +13546,10 @@
           "name": "酷我",
           "declared": true,
           "tested": true,
-          "ok": true,
-          "ms": 5579,
-          "error": null,
-          "urlHost": "yy.zddyr.top/lx/api/kwplay.php",
+          "ok": false,
+          "ms": 5026,
+          "error": "拉流失败：HTTP 502",
+          "urlHost": null,
           "quality": "128k"
         },
         {
@@ -13558,9 +13558,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3060,
+          "ms": 6866,
           "error": null,
-          "urlHost": "fsandroid.tx.kugou.com/202612302354/5f1aeba8f216fbd9b709e0762190f34e/v…",
+          "urlHost": "fsandroid.tx.kugou.com/202612310600/bf1b813ed910f601191d6d40af37ee5a/v…",
           "quality": "128k"
         },
         {
@@ -13569,7 +13569,7 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 22497,
+          "ms": 14784,
           "error": null,
           "urlHost": "freetyst.nf.migu.cn/public/product11th/product48/2026/11/1212/2019%…",
           "quality": "128k"
@@ -13580,26 +13580,20 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 21020,
-          "error": "所有后端均失败（共 2 个） 星海汽水主线路: 请求超时 10000ms 星海汽水备用线路: 请求超时 10000ms；This operation was aborted（yy.zddyr.top）",
+          "ms": 25470,
+          "error": "拉流网络失败：UND_ERR_CONNECT_TIMEOUT",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 5,
+        "ok": 3,
         "tested": 6,
         "total": 6
       },
-      "checkedAt": "2026-12-30T16:09:54.792Z",
-      "durationMs": 22503,
+      "checkedAt": "2026-12-30T22:09:07.470Z",
+      "durationMs": 40005,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 6
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -13845,6 +13839,12 @@
           "status": "partial",
           "ok": 5,
           "tested": 6
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 3,
+          "tested": 6
         }
       ]
     },
@@ -13872,7 +13872,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 829,
+          "ms": 557,
           "error": "fetch failed；CERT_HAS_EXPIRED（103.79.184.97）",
           "urlHost": null,
           "quality": "128k"
@@ -13883,7 +13883,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2261,
+          "ms": 944,
           "error": "fetch failed；CERT_HAS_EXPIRED（103.79.184.97）",
           "urlHost": null,
           "quality": "128k"
@@ -13894,7 +13894,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2273,
+          "ms": 1020,
           "error": "fetch failed；CERT_HAS_EXPIRED（103.79.184.97）",
           "urlHost": null,
           "quality": "128k"
@@ -13905,7 +13905,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1772,
+          "ms": 1043,
           "error": "fetch failed；CERT_HAS_EXPIRED（103.79.184.97）",
           "urlHost": null,
           "quality": "128k"
@@ -13916,7 +13916,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2277,
+          "ms": 861,
           "error": "fetch failed；CERT_HAS_EXPIRED（103.79.184.97）",
           "urlHost": null,
           "quality": "128k"
@@ -13960,7 +13960,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 1968,
+          "ms": 776,
           "error": "fetch failed；CERT_HAS_EXPIRED（103.79.184.97）",
           "urlHost": null,
           "quality": "128k"
@@ -13971,15 +13971,9 @@
         "tested": 6,
         "total": 9
       },
-      "checkedAt": "2026-12-30T16:10:17.294Z",
-      "durationMs": 2284,
+      "checkedAt": "2026-12-30T22:09:19.977Z",
+      "durationMs": 1050,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 6
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -14222,6 +14216,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 6
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 6
@@ -14242,7 +14242,7 @@
       "description": "聚合自公开接口 Q群516649104",
       "homepage": null,
       "expire": null,
-      "status": "unavailable",
+      "status": "partial",
       "initOk": true,
       "initError": null,
       "platforms": [
@@ -14252,7 +14252,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 11246,
+          "ms": 2720,
           "error": "拉流失败：HTTP 520",
           "urlHost": null,
           "quality": "128k"
@@ -14263,7 +14263,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 22721,
+          "ms": 17063,
           "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
@@ -14273,10 +14273,10 @@
           "name": "QQ音乐",
           "declared": true,
           "tested": true,
-          "ok": false,
-          "ms": 20888,
-          "error": "拉流失败：HTTP 522",
-          "urlHost": null,
+          "ok": true,
+          "ms": 1578,
+          "error": null,
+          "urlHost": "isure6.stream.qqmusic.qq.com/C400002MX8Ea4e5RDS.m4a",
           "quality": "128k"
         },
         {
@@ -14285,7 +14285,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 8003,
+          "ms": 5632,
           "error": "所有API源均失败: wwwweb: wwwweb: 未返回有效链接 gdstudio: gdstudio 获取失败 念心wy: 请求超时(4000ms)；ECONNREFUSED（8.137.89.103:10004）",
           "urlHost": null,
           "quality": "128k"
@@ -14296,26 +14296,20 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2996,
-          "error": "所有API源均失败: oiapi咪咕: oiapi咪咕: 未返回有效链接 咪咕搜索: fetch failed；ETIMEDOUT（app.c.nf.migu.cn）",
+          "ms": 2884,
+          "error": "所有API源均失败: oiapi咪咕: oiapi咪咕: 未返回有效链接 咪咕搜索: 咪咕: 暂不提供试听地址；ECONNREFUSED（8.137.89.103:10004）",
           "urlHost": null,
           "quality": "128k"
         }
       ],
       "stats": {
-        "ok": 0,
+        "ok": 1,
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:10:19.578Z",
-      "durationMs": 22730,
+      "checkedAt": "2026-12-30T22:09:21.027Z",
+      "durationMs": 17072,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "partial",
-          "ok": 1,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "partial",
@@ -14560,6 +14554,12 @@
           "at": "2026-12-30T16:05:22.727Z",
           "status": "unavailable",
           "ok": 0,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
+          "status": "partial",
+          "ok": 1,
           "tested": 5
         }
       ]
@@ -14588,7 +14588,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 4423,
+          "ms": 3565,
           "error": "NOT_FOUND: 所有源均失败 [[128k] NOT_FOUND: 网易云该歌曲不可试听(可能需VIP)，跳过]",
           "urlHost": null,
           "quality": "128k"
@@ -14599,9 +14599,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 1586,
+          "ms": 2254,
           "error": null,
-          "urlHost": "kw-er.kuwo.cn/0fac16e4f20d640c351df80c358eb84b/6b352af5/resou…",
+          "urlHost": "kw-er.kuwo.cn/b365d1d79223a33f264899cf7232b308/6b358124/resou…",
           "quality": "128k"
         },
         {
@@ -14610,9 +14610,9 @@
           "declared": true,
           "tested": true,
           "ok": true,
-          "ms": 3454,
+          "ms": 1256,
           "error": null,
-          "urlHost": "yy.zddyr.top/lx/api/kwplay.php",
+          "urlHost": "kw-er.kuwo.cn/713899a38c482f14e580aefbfb4ee945/6b358054/resou…",
           "quality": "128k"
         },
         {
@@ -14621,8 +14621,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2493,
-          "error": "NOT_FOUND: 所有源均失败 [[128k] NOT_FOUND: 溯音酷我签名URL已过期(CDN 410)，不可播]；HTTP 410（kw-er.kuwo.cn）",
+          "ms": 1599,
+          "error": "NOT_FOUND: 所有源均失败 [[128k] RATE_LIMIT: 音源[溯音酷我]已熔断]",
           "urlHost": null,
           "quality": "128k"
         },
@@ -14632,7 +14632,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 2374,
+          "ms": 1745,
           "error": "NOT_FOUND: 所有源均失败 [[128k] RATE_LIMIT: 音源[溯音酷我]已熔断]",
           "urlHost": null,
           "quality": "128k"
@@ -14643,15 +14643,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:10:21.828Z",
-      "durationMs": 4428,
+      "checkedAt": "2026-12-30T22:09:38.099Z",
+      "durationMs": 3569,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "available",
-          "ok": 5,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "available",
@@ -14894,6 +14888,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "partial",
+          "ok": 2,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "partial",
           "ok": 2,
           "tested": 5
@@ -14924,7 +14924,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 18803,
+          "ms": 8248,
           "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
@@ -14935,7 +14935,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 12277,
+          "ms": 15428,
           "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
@@ -14946,8 +14946,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 11424,
-          "error": "拉流失败：HTTP 522",
+          "ms": 12320,
+          "error": "拉流失败：HTTP 520",
           "urlHost": null,
           "quality": "128k"
         },
@@ -14957,8 +14957,8 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 5304,
-          "error": "拉流失败：HTTP 520",
+          "ms": 8506,
+          "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
         },
@@ -14968,7 +14968,7 @@
           "declared": true,
           "tested": true,
           "ok": false,
-          "ms": 14557,
+          "ms": 13981,
           "error": "拉流失败：HTTP 522",
           "urlHost": null,
           "quality": "128k"
@@ -14979,15 +14979,9 @@
         "tested": 5,
         "total": 5
       },
-      "checkedAt": "2026-12-30T16:10:26.254Z",
-      "durationMs": 21836,
+      "checkedAt": "2026-12-30T22:09:41.668Z",
+      "durationMs": 18069,
       "history": [
-        {
-          "at": "2026-12-17T15:04:42.894Z",
-          "status": "unavailable",
-          "ok": 0,
-          "tested": 5
-        },
         {
           "at": "2026-12-17T20:33:53.064Z",
           "status": "unavailable",
@@ -15230,6 +15224,12 @@
         },
         {
           "at": "2026-12-30T16:05:22.727Z",
+          "status": "unavailable",
+          "ok": 0,
+          "tested": 5
+        },
+        {
+          "at": "2026-12-30T22:05:07.626Z",
           "status": "unavailable",
           "ok": 0,
           "tested": 5
